@@ -10,5 +10,12 @@ for x in "banana":
 
 ####################################
 
+for i in range(0, 10) :
+  print(i)    
 
+####################################
 
+collection = ['hey', 5, 'd']
+
+for x in collection:
+    print(x)

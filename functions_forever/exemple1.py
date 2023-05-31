@@ -31,3 +31,8 @@ nulo = 'Daniel Augusto Smanioto'
 if (nulo is None) != True :
     print(nulo)
 
+# .....
+name = 'John'
+message = f'Hi {name}'
+print(message)
+# .....

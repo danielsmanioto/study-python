@@ -1,15 +1,19 @@
 # Functions
-def somar(number1, number2) :
+def somar(number1, number2):
     return number1 + number2
 
-def multiplicar(number1, number2) :
+
+def multiplicar(number1, number2):
     return number1 * number2
 
-def subtrair(number1, number2) :
+
+def subtrair(number1, number2):
     return number1 - number2
 
-def dividir(number1, number2) :
+
+def dividir(number1, number2):
     return number1 / number2
+
 
 # Executing
 
@@ -32,8 +36,5 @@ print("div " + str(div))
 isTrue = soma == 20 and mult == 100 and sub == 0 and div == 1
 if isTrue:
     print("Tested as success")
-else :
-    print("Teste failt Expected True but returned " + str(isTrue) )
-
-
-
+else:
+    print("Teste failt Expected True but returned " + str(isTrue))

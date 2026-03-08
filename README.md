@@ -8,6 +8,7 @@ Este repositório contém exemplos práticos e scripts para aprender e praticar 
 
 - [`cadastra_dynamo`](./cadastra_dynamo/README.md): Scripts para manipulação de tabelas no DynamoDB.
 - [`cadastro_mysql`](./cadastro_mysql/README.md): Scripts para uso com MySQL.
+- [`lambda-login`](./lambda-login/README.md): Função AWS Lambda em Python para autenticação de usuários, com arquivos Terraform para provisionamento na AWS.
 
 ### Comandos Básicos em Python
 

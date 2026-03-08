@@ -1,3 +1,11 @@
 /app/
 /idea/
 .idea/
+__pycache__/
+*.pyc
+*.pyo
+lambda-login/terraform/lambda_function.zip
+lambda-login/terraform/.terraform/
+lambda-login/terraform/.terraform.lock.hcl
+lambda-login/terraform/terraform.tfstate
+lambda-login/terraform/terraform.tfstate.backup

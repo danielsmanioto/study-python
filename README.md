@@ -1,26 +1,47 @@
-# study-python
+# Study Python
 
-1. Executar aplicação python
+Este repositório contém exemplos práticos e scripts para aprender e praticar Python. Inclui diversas aplicações e exemplos, organizados em subprojetos. Siga as instruções abaixo para começar!
 
-`python <nome-arquivo>.py`<br>
-`python3 <nome-arquivo>.py`
+## Estrutura do Repositório
 
-2.1. Executar aplicação local 
+### Projetos
 
-`python` <br>
-`python3`
+- [`cadastra_dynamo`](./cadastra_dynamo/README.md): Scripts para manipulação de tabelas no DynamoDB.
+- [`cadastro_mysql`](./cadastro_mysql/README.md): Scripts para uso com MySQL.
 
-2.2. Sair applicação
+### Comandos Básicos em Python
 
-`quit()`
+1. **Executar um arquivo Python:**
+   ```bash
+   python <nome-arquivo>.py
+   python3 <nome-arquivo>.py
+   ```
 
+2. **Abrir o interpretador local:**
+   ```bash
+   python
+   python3
+   ```
 
+3. **Sair do interpretador:**
+   ```python
+   quit()
+   ```
 
-# Outros comandos
+4. **Verificar versão do Python instalada:**
+   ```bash
+   python --version
+   python3 --version
+   ```
 
-`python --version` : Checar versão python instalada <br> 
-`python3 --version` : Checar versão python2 instalada <br> 
+---
 
+## Requisitos
 
+Certifique-se de ter o Python instalado em sua máquina. Para projetos específicos, consulte os READMEs individuais para detalhes de dependências e execução.
 
-  
+---
+
+## Contribuições
+
+Contribuições são bem-vindas! Sinta-se à vontade para abrir issues e enviar pull requests.

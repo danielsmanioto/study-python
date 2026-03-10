@@ -1,6 +1,8 @@
+# Updated .gitignore to exclude IDE folders like .idea and .vscode
+.idea/
+.vscode/
 /app/
 /idea/
-.idea/
 __pycache__/
 *.pyc
 *.pyo

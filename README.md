@@ -20,6 +20,7 @@ Este repositório é um guia prático de aprendizado em Python, contendo desde c
 
 | Projeto | Descrição | Tags |
 |---------|-----------|------|
+| **[`agenda-mongodb`](./agenda-mongodb/README.md)** | CLI para cadastrar/consultar contatos no MongoDB | `MongoDB` `Docker` `CLI` `CRUD` |
 | **[`cadastra_dynamo`](./cadastra_dynamo/README.md)** | Manipulação de tabelas AWS DynamoDB com Python | `AWS` `DynamoDB` `NoSQL` `Docker` |
 | **[`cadastro_mysql`](./cadastro_mysql/README.md)** | Operações CRUD em MySQL com Python | `MySQL` `SQL` `Database` `Docker` |
 | **[`lambda-login`](./lambda-login/README.md)** | Função AWS Lambda para autenticação com Terraform IaC | `AWS Lambda` `API Gateway` `Terraform` `Auth` |

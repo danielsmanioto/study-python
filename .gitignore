@@ -9,6 +9,10 @@
 .env.local
 .env.*.local
 
+# Except .env.example files (those are safe templates)
+!.env.example
+!**/.env.example
+
 # Python cache
 __pycache__/
 *.pyc

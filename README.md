@@ -25,6 +25,7 @@ Este repositório é um guia prático de aprendizado em Python, contendo desde c
 | **[`lambda-login`](./lambda-login/README.md)** | Função AWS Lambda para autenticação com Terraform IaC | `AWS Lambda` `API Gateway` `Terraform` `Auth` |
 | **[`api-fastapi`](./api-fastapi/README.md)** | API REST com FastAPI | `FastAPI` `REST API` `Async` |
 | **[`api-flask`](./api-flask/README.md)** | API REST com Flask | `Flask` `REST API` `Web` |
+| **[`api-enderecos-viacep`](./api-enderecos-viacep/README.md)** | Integração com API ViaCEP (CEP → Endereço) | `REST API` `Integration` `ViaCEP` |
 | **[`web-calculadora`](./web-calculadora/README.md)** | Aplicação web de calculadora | `Web` `Frontend` `Backend` |
 
 ### 🧩 Módulos de Aprendizado

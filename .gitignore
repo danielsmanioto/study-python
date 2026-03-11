@@ -3,11 +3,26 @@
 .vscode/
 /app/
 /idea/
+
+# Environment variables (NEVER commit!)
+.env
+.env.local
+.env.*.local
+
+# Python cache
 __pycache__/
 *.pyc
 *.pyo
+
+# AWS & Terraform (sensitive files)
 lambda-login/terraform/lambda_function.zip
 lambda-login/terraform/.terraform/
 lambda-login/terraform/.terraform.lock.hcl
 lambda-login/terraform/terraform.tfstate
 lambda-login/terraform/terraform.tfstate.backup
+
+# IDE & OS
+.DS_Store
+*.swp
+*.swo
+*~

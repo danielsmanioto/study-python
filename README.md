@@ -3,8 +3,7 @@
 > Um repositório completo de exemplos práticos, scripts e projetos para aprender e dominar Python do básico ao avançado.
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue?style=flat-square&logo=python)](https://www.python.org/)
-[![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
-[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)](https://github.com)
+[![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)](https://github.com/danielsmanioto/study-python)
 
 ---
 
@@ -37,13 +36,26 @@ Este repositório é um guia prático de aprendizado em Python, contendo desde c
 | `exceptions_pass_values/` | Exceções | Tratamento de exceções |
 | `functions/` | Funções | Definição e uso de funções |
 | `loops/` | Controle de Fluxo | `for` e `while` |
-| `lambda-login/` | Funções Anônimas | Expressões lambda |
 | `list/` | Estruturas de Dados | Listas e manipulações |
 | `numbers/` | Tipos Numéricos | Operações com números |
 | `operators/` | Operadores | Operadores lógicos e aritméticos |
 | `variables/` | Variáveis | Tipos e atribuições |
+| `datatypes/` | Tipos de dados | Tipos built-in |
+| `if/` e `fluxos/` | Controle de Fluxo | Condicionais e checagem de valores |
+| `functions/` e `functions_forever/` | Funções | Definição, escopo e exemplos |
+| `calculator/` e `venda/` | Exercícios | Calculadora e cálculo de venda |
+| `hello/`, `first_app_pycharm/`, `script-pycharm/` | Primeiros passos | Hello world, app inicial e módulos da stdlib (`os`, `sys`, `json`, `datetime`, `random`, `math`) |
 | `pyspark_hello/` | Big Data | Introdução ao PySpark |
 | `roteiro-de-estudos.md` | 🎓 | **Roadmap completo para Senior Level** |
+
+### 🏛️ Specs (próximos projetos)
+
+Projetos novos nascem de um PRD em [`specs/`](./specs/) antes do código:
+
+| Spec | Tema | Status |
+|------|------|--------|
+| **[`001-projeto-hexagonal`](./specs/001-projeto-hexagonal/PRD.md)** | Aplicação Python em Arquitetura Hexagonal (Ports & Adapters) | Rascunho |
+| **[`002-patterns-python`](./specs/002-patterns-python/PRD.md)** | Design patterns aplicados e evoluídos sobre o 001 | Rascunho |
 
 ---
 
@@ -59,16 +71,19 @@ Este repositório é um guia prático de aprendizado em Python, contendo desde c
 
 ```bash
 # Clone o repositório
-git clone https://github.com/seu-usuario/study-python.git
+git clone https://github.com/danielsmanioto/study-python.git
 cd study-python
 
 # (Opcional) Crie um ambiente virtual
-python -m venv venv
-source venv/bin/activate  # No Windows: venv\Scripts\activate
+python -m venv .venv
+source .venv/bin/activate  # No Windows: .venv\Scripts\activate
 
-# Instale as dependências (se aplicável ao projeto)
+# Cada projeto tem suas próprias dependências (não há requirements.txt na raiz)
+cd api-fastapi            # exemplo
 pip install -r requirements.txt
 ```
+
+> Alguns projetos usam o nome `requerements.txt` (com erro de grafia) ou não têm arquivo de dependências. Confira o README de cada pasta.
 
 ---
 
@@ -90,9 +105,8 @@ quit()  # ou Ctrl+D
 python --version
 python3 --version
 
-# Executar testes
-pytest
-python -m unittest discover
+# Executar testes (hoje só existe teste real em lambda-login)
+pytest lambda-login
 ```
 
 ---
@@ -185,8 +199,10 @@ study-python/
 ├── 📁 functions/              # Function examples
 ├── 📁 loops/                  # Flow control
 ├── 📁 pyspark_hello/          # PySpark intro
-├── 📁 tests/                  # Test files
+├── 📁 specs/                  # PRDs: 001-projeto-hexagonal, 002-patterns-python
+├── 📁 tests/                  # Scripts de estudo (ainda não é suíte pytest)
 ├── 📄 roteiro-de-estudos.md   # Complete Python study roadmap
+├── 📄 CLAUDE.md / AGENTS.md   # Guia para agentes de código
 ├── 📄 README.md               # Este arquivo
 ├── 📄 .gitignore              # Git ignore file
 └── 📄 .env.example            # Environment variables template
@@ -195,6 +211,8 @@ study-python/
 ---
 
 ## 🎓 Tópicos Cobertos
+
+> ✅ = há exemplo no repositório. Itens de nível intermediário e avançado marcados com 🗺️ estão no [`roteiro-de-estudos.md`](./roteiro-de-estudos.md) como teoria/roadmap, ainda sem projeto próprio.
 
 ### Básico
 - ✅ Variáveis e tipos de dados
@@ -206,18 +224,18 @@ study-python/
 ### Intermediário
 - ✅ Programação Orientada a Objetos
 - ✅ Exceções e tratamento de erros
-- ✅ Módulos e pacotes
-- ✅ Compreensões (list, dict, set)
-- ✅ Generators e iteradores
-- ✅ Decorators
+- ✅ Módulos da biblioteca padrão (`script-pycharm/`)
+- 🗺️ Compreensões (list, dict, set)
+- 🗺️ Generators e iteradores
+- 🗺️ Decorators
 
 ### Avançado
-- ✅ Async/await e concorrência
-- ✅ Descriptors e properties
-- ✅ Context managers
-- ✅ Metaclasses
-- ✅ Design patterns
-- ✅ Testing (pytest, unittest)
+- 🗺️ Async/await e concorrência
+- 🗺️ Descriptors e properties
+- 🗺️ Context managers
+- 🗺️ Metaclasses
+- 🏛️ Arquitetura Hexagonal e Design patterns → specs [001](./specs/001-projeto-hexagonal/PRD.md) e [002](./specs/002-patterns-python/PRD.md)
+- ✅ Testing (pytest em `lambda-login`)
 - ✅ Web frameworks (FastAPI, Flask)
 - ✅ AWS (Lambda, DynamoDB)
 - ✅ Infrastructure as Code (Terraform)
@@ -243,9 +261,12 @@ study-python/
 
 ---
 
-## 📜 Licença
+## ⚠️ Pendências conhecidas
 
-Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICENSE) para detalhes.
+- As pastas `venv/` (raiz, `first_app_pycharm/`, `script-pycharm/`) e `.idea/` estão **versionadas** (~3,5 mil arquivos). Para remover do índice sem apagar do disco: `git rm -r --cached venv first_app_pycharm/venv script-pycharm/venv script-pycharm/.idea first_app_pycharm/.idea`.
+- Não há arquivo `LICENSE`; defina a licença antes de divulgar o repositório.
+- `tests/test.py` é um script de estudo, não uma suíte de testes.
+- Os exemplos de Docker local usam credenciais fictícias (`password`, `fakeSecretAccessKey`); nunca reutilize em ambiente real.
 
 ---
 
@@ -254,7 +275,6 @@ Este projeto está licenciado sob a Licença MIT - veja o arquivo [LICENSE](LICE
 **Daniel Smanioto**
 
 - 🌐 GitHub: [@danielsmanioto](https://github.com/danielsmanioto)
-- 📧 Email: [seu-email@exemplo.com](mailto:seu-email@exemplo.com)
 
 ---
 
@@ -264,4 +284,4 @@ Se este repositório ajudou você em sua jornada com Python, considere dar uma �
 
 ---
 
-**Última atualização:** 2026-03-11 | **Versão:** 2.0
+**Última atualização:** 2026-12-01 | **Versão:** 2.1

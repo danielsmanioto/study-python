@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Status | Rascunho |
+| Status | Implementado (M1–M6). Detalhes em [`spec.md`](./spec.md) |
 | Autor | Daniel Smanioto |
 | Data | 2026-12-01 |
 | Pasta do código | `hexagonal-clima/` (raiz do repositório) |

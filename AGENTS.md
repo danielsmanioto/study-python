@@ -20,6 +20,8 @@ Guia para agentes de código (Claude Code, Codex, Copilot, etc.) neste repositó
 | Rodar um script | `cd <projeto> && python arquivo.py` |
 | Subir bancos locais | `cd <projeto> && docker compose up -d` (Mongo, DynamoDB local, MySQL) |
 | Teste do Lambda | `pytest lambda-login` |
+| Hexagonal (testes) | `cd hexagonal-clima && .venv/bin/pytest` |
+| Hexagonal (tipos e arquitetura) | `cd hexagonal-clima && .venv/bin/mypy && .venv/bin/lint-imports` |
 | Infra do Lambda | `cd lambda-login/terraform && terraform plan` |
 
 Sempre leia o `README.md` do projeto antes de rodar; ele manda sobre comandos e portas.
@@ -29,7 +31,8 @@ Sempre leia o `README.md` do projeto antes de rodar; ele manda sobre comandos e 
 - Projetos práticos: `agenda-mongodb`, `cadastra_dynamo`, `cadastro_mysql`, `lambda-login`, `api-fastapi`, `api-flask`, `api-enderecos-viacep`, `web-calculadora`, `pyspark_hello`.
 - Fundamentos (scripts soltos): `variables`, `datatypes`, `operators`, `if`, `loops`, `list`, `functions`, `classes`, `exceptions_pass_values`, `numbers`, `fluxos`, `venda`, `calculator`.
 - Documentos: `roteiro-de-estudos.md` (roadmap Senior), `README.md`.
-- **`specs/`**: PRDs dos próximos projetos (`001-projeto-hexagonal`, `002-patterns-python`). Leia o PRD antes de implementar qualquer coisa que ele cubra.
+- **`hexagonal-clima/`**: implementação dos specs 001 e 002 (hexagonal + patterns P1–P6). Padrões documentados em `docs/patterns/`.
+- **`specs/`**: PRD e `spec.md` de cada projeto (`001-projeto-hexagonal`, `002-patterns-python`). Leia o PRD antes de implementar qualquer coisa que ele cubra.
 
 ## Convenções
 

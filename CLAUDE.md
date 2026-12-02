@@ -18,7 +18,9 @@ Os próximos projetos nascem em `specs/NNN-nome/`, com um `PRD.md` antes de qual
 - `specs/001-projeto-hexagonal/` — aplicação Python em Arquitetura Hexagonal (Ports & Adapters).
 - `specs/002-patterns-python/` — design patterns aplicados e evoluídos sobre a base do 001.
 
-O `PRD.md` é a fonte de verdade. Se o código divergir dele, atualize o PRD na mesma mudança ou pergunte. O código de cada spec vai em uma pasta própria na raiz (nome definido no PRD), não dentro de `specs/`.
+O `PRD.md` é a fonte de verdade. Se o código divergir dele, atualize o PRD na mesma mudança ou pergunte. Cada spec tem também um `spec.md` técnico (contratos, tarefas, status). O código vai em uma pasta própria na raiz, não dentro de `specs/`: os specs 001 e 002 vivem em `hexagonal-clima/` (veja o README dela; docs de cada padrão em `docs/patterns/`).
+
+Comandos de `hexagonal-clima/` (usar o `.venv` da pasta): `.venv/bin/pytest`, `.venv/bin/mypy`, `.venv/bin/lint-imports`. O `make` pode não estar disponível no macOS sem as ferramentas da Apple; rode os comandos direto.
 
 ## Regras
 

@@ -54,8 +54,8 @@ Projetos novos nascem de um PRD em [`specs/`](./specs/) antes do código:
 
 | Spec | Tema | Status |
 |------|------|--------|
-| **[`001-projeto-hexagonal`](./specs/001-projeto-hexagonal/PRD.md)** | Aplicação Python em Arquitetura Hexagonal (Ports & Adapters) | Rascunho |
-| **[`002-patterns-python`](./specs/002-patterns-python/PRD.md)** | Design patterns aplicados e evoluídos sobre o 001 | Rascunho |
+| **[`001-projeto-hexagonal`](./specs/001-projeto-hexagonal/PRD.md)** | Aplicação Python em Arquitetura Hexagonal (Ports & Adapters) → [`hexagonal-clima/`](./hexagonal-clima/README.md) | ✅ Implementado |
+| **[`002-patterns-python`](./specs/002-patterns-python/PRD.md)** | Design patterns aplicados e evoluídos sobre o 001 (P1–P6) | ✅ P1–P6 · P7–P10 backlog |
 
 ---
 
@@ -199,6 +199,7 @@ study-python/
 ├── 📁 functions/              # Function examples
 ├── 📁 loops/                  # Flow control
 ├── 📁 pyspark_hello/          # PySpark intro
+├── 📁 hexagonal-clima/        # Specs 001 + 002 implementados
 ├── 📁 specs/                  # PRDs: 001-projeto-hexagonal, 002-patterns-python
 ├── 📁 tests/                  # Scripts de estudo (ainda não é suíte pytest)
 ├── 📄 roteiro-de-estudos.md   # Complete Python study roadmap
